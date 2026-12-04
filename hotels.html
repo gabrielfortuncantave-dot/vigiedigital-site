@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0a0b0d">
+<meta name="theme-color" content="#120d09">
 <title>Hôtels · Vigie, réceptionniste IA au téléphone</title>
 <meta name="description" content="Vigie pour les hôtels indépendants : un réceptionniste IA qui décroche quand la réception est occupée, donne le prix, réserve la chambre pendant l’appel et prévient l’équipe. 149 € par mois, premier mois offert.">
 <meta property="og:type" content="website">
@@ -22,7 +22,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#c9a96e">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#d8a65c">
 <meta property="og:locale" content="fr_FR">
 <link rel="canonical" href="https://vigiedigital.fr/hotels.html">
 <script>document.documentElement.classList.add('lz')</script>
@@ -34,7 +34,7 @@
 @font-face{font-family:"Inter Tight";src:url(fonts/inter-tight-400-700-35babd43.woff2) format("woff2");font-weight:400 700;font-display:swap}
 @font-face{font-family:Inter;src:url(fonts/inter-400-f11d729b.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Inter;src:url(fonts/inter-600-705d6250.woff2) format("woff2");font-weight:600;font-display:swap}
-:root{--bg:#0a0b0d;--bg-2:#0f1114;--panel:#14171b;--line:#1f2328;--line-2:#2a2f36;--tx:#ecedee;--tx-2:#a7acb3;--tx-3:#7d838b;--acc:#c9a96e;--acc-2:#e2c896;--ok:#5fb08a;--warn:#d6a24a;--info:#6c93c9;--max:1240px;--ease:cubic-bezier(.16,1,.3,1)}
+:root{--bg:#120d09;--bg-2:#19120c;--panel:#20180f;--line:#2c2117;--line-2:#3d2f21;--tx:#f5ede1;--tx-2:#c4b6a3;--tx-3:#96887a;--acc:#d8a65c;--acc-2:#f0d09a;--ok:#5fb08a;--warn:#d6a24a;--info:#6c93c9;--max:1240px;--ease:cubic-bezier(.16,1,.3,1)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:88px;background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
@@ -43,8 +43,8 @@ a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
 button{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--acc-2);outline-offset:3px;border-radius:6px}
-html{scrollbar-color:#2a2f36 var(--bg)}
-::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:#2a2f36;border-radius:10px;border:2px solid var(--bg)}
+html{scrollbar-color:#3d2f21 var(--bg)}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:#3d2f21;border-radius:10px;border:2px solid var(--bg)}
 .wrap{width:min(calc(100% - 48px),var(--max));margin:0 auto}
 .skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;z-index:99;background:var(--tx);color:var(--bg);padding:10px 14px;border-radius:8px}
 h1,h2,h3,h4{font-family:"Inter Tight",Inter,sans-serif;font-weight:600;margin:0;text-wrap:balance}
@@ -52,12 +52,12 @@ h2{font-size:clamp(34px,4.4vw,58px);line-height:1.02;letter-spacing:-.035em}
 .lede{color:var(--tx-2);font-size:17px;max-width:58ch;margin:18px 0 0}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:10px;font-weight:600;font-size:15px;transition:background .25s var(--ease),transform .25s var(--ease),border-color .25s}
 .btn svg{width:16px;height:16px}
-.btn-primary{background:var(--tx);color:#0d0f12}.btn-primary:hover{background:#fff;transform:translateY(-1px)}
-.btn-ghost{border:1px solid var(--line-2);color:var(--tx)}.btn-ghost:hover{border-color:#4a515a;background:#111418}
+.btn-primary{background:var(--tx);color:#17110b}.btn-primary:hover{background:#fff;transform:translateY(-1px)}
+.btn-ghost{border:1px solid var(--line-2);color:var(--tx)}.btn-ghost:hover{border-color:#5a4a38;background:#1f1710}
 
 /* nav */
 .nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
-.nav.scrolled{background:rgba(10,11,13,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.nav.scrolled{background:rgba(18,13,9,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
 .nav-row{display:flex;align-items:center;justify-content:space-between;height:72px;gap:24px}
 .brand{display:flex;align-items:center;gap:10px;min-height:44px;font:600 21px "Inter Tight",sans-serif;letter-spacing:-.02em}
 .brand svg{width:24px;height:24px}
@@ -71,16 +71,16 @@ h2{font-size:clamp(34px,4.4vw,58px);line-height:1.02;letter-spacing:-.035em}
 .hero{position:relative;min-height:min(100vh,900px);display:flex;align-items:center;overflow:hidden;isolation:isolate;padding:120px 0 80px}
 .hero-art{position:absolute;inset:0;z-index:-2}
 .hero-art img{width:100%;height:100%;object-fit:cover;object-position:62% 50%;transform:scale(1.04);will-change:transform;transition:transform 1.2s var(--ease)}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,11,13,.94) 0%,rgba(10,11,13,.84) 34%,rgba(10,11,13,.4) 62%,rgba(10,11,13,.1) 85%),linear-gradient(0deg,var(--bg) 0%,rgba(10,11,13,0) 26%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(18,13,9,.94) 0%,rgba(18,13,9,.84) 34%,rgba(18,13,9,.4) 62%,rgba(18,13,9,.1) 85%),linear-gradient(0deg,var(--bg) 0%,rgba(18,13,9,0) 26%)}
 .hero-copy{max-width:760px}
 .hero-phone{position:absolute;z-index:0;top:50%;right:max(5vw,calc((100vw - 1240px)/2 + 10px));width:clamp(270px,24vw,390px);transform:translateY(-44%);pointer-events:none}
-.hero-phone::before{content:"";position:absolute;inset:8% -30% 0 -30%;background:radial-gradient(closest-side,rgba(201,169,110,.28),rgba(201,169,110,.08) 55%,transparent);filter:blur(18px);z-index:-1}
+.hero-phone::before{content:"";position:absolute;inset:8% -30% 0 -30%;background:radial-gradient(closest-side,rgba(216,166,92,.28),rgba(216,166,92,.08) 55%,transparent);filter:blur(18px);z-index:-1}
 .hero-phone img{display:block;width:100%;height:auto;filter:drop-shadow(0 50px 60px rgba(0,0,0,.65));animation:phoneFloat 7s ease-in-out infinite}
 @keyframes phoneFloat{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-14px) rotate(.6deg)}}
 @media (prefers-reduced-motion:reduce){.hero-phone img{animation:none}}
 @media (max-width:1180px){.hero-phone{display:none}}
 
-.where{display:inline-flex;align-items:center;gap:10px;padding:5px 14px 5px 5px;border:1px solid var(--line-2);border-radius:999px;font-size:13px;color:var(--tx-2);background:rgba(15,17,20,.6)}
+.where{display:inline-flex;align-items:center;gap:10px;padding:5px 14px 5px 5px;border:1px solid var(--line-2);border-radius:999px;font-size:13px;color:var(--tx-2);background:rgba(25,18,12,.6)}
 .where b{white-space:nowrap;background:var(--acc);color:#1a1509;font-weight:600;padding:4px 10px;border-radius:999px}
 .hero h1{margin-top:26px;font-size:clamp(44px,5.3vw,78px);line-height:1;letter-spacing:-.045em}
 .hero h1 span{color:rgba(240,222,198,.74)}
@@ -93,7 +93,7 @@ h2{font-size:clamp(34px,4.4vw,58px);line-height:1.02;letter-spacing:-.035em}
 .strip-row{display:grid;grid-template-columns:repeat(2,1fr)}
 .strip a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px 24px;border-left:1px solid var(--line);font:500 17px "Inter Tight",sans-serif;transition:background .25s}
 .strip a:last-child{border-right:1px solid var(--line)}
-.strip a:hover{background:#13161a}
+.strip a:hover{background:#1f1710}
 .strip small{display:block;font:400 12px Inter,sans-serif;color:var(--tx-3);margin-top:2px}
 .strip svg{width:16px;height:16px;color:var(--acc);flex:none}
 
@@ -112,9 +112,9 @@ section{position:relative}
 /* restaurant suite */
 .suite{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
 .suite-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
-.suite-art{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line-2);box-shadow:0 30px 80px -20px rgba(0,0,0,.7),0 0 0 1px rgba(201,169,110,.06)}
+.suite-art{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line-2);box-shadow:0 30px 80px -20px rgba(0,0,0,.7),0 0 0 1px rgba(216,166,92,.06)}
 .suite-art img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.suite-art figcaption{position:absolute;left:16px;bottom:14px;font-size:11px;color:#c9ccd0;background:rgba(10,11,13,.6);padding:4px 9px;border-radius:6px}
+.suite-art figcaption{position:absolute;left:16px;bottom:14px;font-size:11px;color:#c9ccd0;background:rgba(18,13,9,.6);padding:4px 9px;border-radius:6px}
 .status-pill{display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:6px 12px;border-radius:999px;border:1px solid #3b3426;background:#17140e;color:var(--acc-2);font-size:13px;font-weight:600}
 .status-pill i{width:7px;height:7px;border-radius:50%;background:var(--acc)}
 .modules{margin-top:34px;border-top:1px solid var(--line-2)}
@@ -132,7 +132,7 @@ section{position:relative}
 .tabs::-webkit-scrollbar{display:none}
 .tab{border:0;background:none;padding:11px 18px;border-radius:10px;color:var(--tx-2);font-size:14px;font-weight:600;white-space:nowrap;cursor:pointer;transition:background .25s var(--ease),color .25s}
 .tab:hover{color:var(--tx)}
-.tab[aria-selected=true]{background:var(--tx);color:#0d0f12}
+.tab[aria-selected=true]{background:var(--tx);color:#17110b}
 .panel{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center;margin-top:40px}
 .panel[hidden]{display:none}
 .panel-art{border-radius:22px;overflow:hidden;border:1px solid var(--line-2);background:#000;box-shadow:0 30px 80px -24px rgba(0,0,0,.75)}
@@ -159,12 +159,12 @@ section{position:relative}
 .step p{color:var(--tx-2);font-size:14.5px;margin:8px 0 0}
 
 /* privacy (light band like v5) */
-.light{background:#f4f3f0;color:#0d0f12}
-.light .lede{color:#555a61}
+.light{background:#f4f3f0;color:#17110b}
+.light .lede{color:#5d5245}
 .priv{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.priv article{background:#fff;border:1px solid #e3e1db;border-radius:16px;padding:26px;box-shadow:0 12px 30px -18px rgba(13,15,18,.25)}
+.priv article{background:#fff;border:1px solid #e3e1db;border-radius:16px;padding:26px;box-shadow:0 12px 30px -18px rgba(20,15,10,.25)}
 .priv h3{font-size:20px;letter-spacing:-.015em}
-.priv p{color:#555a61;font-size:14.5px;margin:8px 0 0}
+.priv p{color:#5d5245;font-size:14.5px;margin:8px 0 0}
 .priv svg{width:22px;height:22px;color:#8a6d35;margin-bottom:16px}
 
 /* faq */
@@ -178,7 +178,7 @@ details[open] summary::after{transform:rotate(45deg)}
 details p{margin:0;padding:0 40px 22px 0;color:var(--tx-2);max-width:65ch}
 
 /* final cta */
-.final{padding:110px 0;text-align:center;background:radial-gradient(60% 80% at 50% 100%,rgba(201,169,110,.14),transparent 70%),var(--bg)}
+.final{padding:110px 0;text-align:center;background:radial-gradient(60% 80% at 50% 100%,rgba(216,166,92,.14),transparent 70%),var(--bg)}
 .final h2{max-width:16ch;margin:0 auto}
 .final .lede{margin:18px auto 0}
 .final .hero-cta{justify-content:center}
@@ -204,16 +204,16 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--tx-3);font-si
 .panel-art,.suite-art{position:relative}
 .suite-art{transform:perspective(1300px) rotateX(calc(var(--sx,1)*24deg)) scale(calc(1 - var(--sx,1)*.08));transform-origin:50% 100%;transition:none}
 /* receptionist scrollytelling */
-.agent-sec{padding:120px 0 40px;background:radial-gradient(70% 50% at 30% 30%,rgba(201,169,110,.08),transparent 70%),var(--bg)}
+.agent-sec{padding:120px 0 40px;background:radial-gradient(70% 50% at 30% 30%,rgba(216,166,92,.08),transparent 70%),var(--bg)}
 .agent-intro{max-width:880px}
 .agent-intro h2{font-size:clamp(38px,5.2vw,72px);letter-spacing:-.045em;line-height:1}
 .agent-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:40px}
 .agent-stage{position:sticky;top:0;height:100vh;display:flex;align-items:center;justify-content:center;perspective:1700px}
-.phone-halo{position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(201,169,110,.28),rgba(201,169,110,0) 62%);filter:blur(10px)}
+.phone-halo{position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(216,166,92,.28),rgba(216,166,92,0) 62%);filter:blur(10px)}
 .phone3d{position:relative;width:300px;height:620px;transform-style:preserve-3d;transform:rotateY(var(--ry,-18deg)) rotateX(var(--rx,6deg)) rotateZ(var(--rz,0deg));will-change:transform}
 .phone-back{position:absolute;inset:0;border-radius:54px;background:linear-gradient(160deg,#3a3326,#14120e);transform:translateZ(-18px);box-shadow:0 60px 120px -30px rgba(0,0,0,.9)}
 .phone-body{position:absolute;inset:0;border-radius:54px;padding:11px;background:linear-gradient(150deg,#4a4438 0%,#1b1a17 40%,#0f0f0e 100%);box-shadow:inset 0 0 0 1.5px rgba(255,235,200,.22),inset 0 0 0 4px #0b0b0b;transform:translateZ(0)}
-.screen{position:relative;height:100%;border-radius:44px;overflow:hidden;background:linear-gradient(180deg,#0d0f12,#050607);padding:54px 18px 18px}
+.screen{position:relative;height:100%;border-radius:44px;overflow:hidden;background:linear-gradient(180deg,#17110b,#070504);padding:54px 18px 18px}
 .screen::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.07) 0%,rgba(255,255,255,0) 38%);pointer-events:none}
 .island{position:absolute;top:12px;left:50%;width:96px;height:28px;margin-left:-48px;border-radius:20px;background:#000}
 .screen-head{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--tx-3)}
@@ -225,8 +225,8 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--tx-3);font-si
 .screen-title small{color:var(--tx-3);font-size:11px}
 .convo{display:flex;flex-direction:column;gap:9px}
 .msg{max-width:88%;padding:9px 12px;border-radius:16px;font-size:12.5px;line-height:1.4;animation:msgIn .55s var(--ease) both}
-.msg.client{align-self:flex-start;background:#1c2026;color:var(--tx);border-bottom-left-radius:5px}
-.msg.agent{align-self:flex-end;background:var(--tx);color:#0d0f12;border-bottom-right-radius:5px}
+.msg.client{align-self:flex-start;background:#2a2016;color:var(--tx);border-bottom-left-radius:5px}
+.msg.agent{align-self:flex-end;background:var(--tx);color:#17110b;border-bottom-right-radius:5px}
 .msg.sys{align-self:center;max-width:100%;background:#17140e;border:1px solid #3b3426;color:var(--acc-2);font-weight:600;font-size:11.5px;border-radius:10px}
 .msg.sys.ok{background:#0f1a14;border-color:#22402f;color:#8fd3ae}
 .msg:nth-child(2){animation-delay:.18s}.msg:nth-child(3){animation-delay:.36s}.msg:nth-child(4){animation-delay:.54s}
@@ -244,7 +244,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--tx-3);font-si
 .nomiss h2 span{color:var(--acc-2)}
 .nomiss .lede{max-width:60ch}
 .flow{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px;counter-reset:fl}
-.flow-card{position:relative;padding:28px 26px 30px;border-radius:20px;background:linear-gradient(160deg,#15181d,#0e1013);border:1px solid var(--line-2);box-shadow:0 24px 60px -30px rgba(0,0,0,.8)}
+.flow-card{position:relative;padding:28px 26px 30px;border-radius:20px;background:linear-gradient(160deg,#241b12,#17100a);border:1px solid var(--line-2);box-shadow:0 24px 60px -30px rgba(0,0,0,.8)}
 .flow-card b{display:inline-flex;align-items:center;gap:8px;font:600 13px "Inter Tight",sans-serif;color:var(--tx-3)}
 .flow-card b i{width:9px;height:9px;border-radius:50%}
 .flow-card h3{font-size:24px;line-height:1.12;letter-spacing:-.02em;margin-top:14px}
@@ -254,7 +254,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--tx-3);font-si
 .flow-card.vigie{border-color:#3b3426;background:linear-gradient(160deg,#1b1810,#0f0e0b)}
 .flow-card.vigie b{color:var(--acc-2)}.flow-card.vigie b i{background:var(--ok);box-shadow:0 0 0 5px rgba(95,176,138,.15)}
 .flow-card:not(:last-child)::after{content:"";position:absolute;right:-14px;top:50%;width:10px;height:10px;border-top:1.5px solid var(--acc);border-right:1.5px solid var(--acc);transform:translateY(-50%) rotate(45deg);z-index:2}
-.nm-switch{display:inline-flex;flex-wrap:wrap;gap:6px;margin-top:28px;padding:6px;border:1px solid var(--line-2);border-radius:14px;background:var(--bg-2)}.nm-switch button{border:0;background:none;padding:10px 16px;border-radius:10px;color:var(--tx-2);font-size:14px;font-weight:600;cursor:pointer;transition:background .25s var(--ease),color .25s}.nm-switch button:hover{color:var(--tx)}.nm-switch button[aria-pressed=true]{background:var(--tx);color:#0d0f12}.flow-card h3,.flow-card p{transition:opacity .35s var(--ease)}.flow.swap .flow-card h3,.flow.swap .flow-card p{opacity:0}@media (max-width:640px){.nm-switch{display:grid;grid-template-columns:1fr 1fr;width:100%}.nm-switch button{padding:11px 8px;font-size:13px}}
+.nm-switch{display:inline-flex;flex-wrap:wrap;gap:6px;margin-top:28px;padding:6px;border:1px solid var(--line-2);border-radius:14px;background:var(--bg-2)}.nm-switch button{border:0;background:none;padding:10px 16px;border-radius:10px;color:var(--tx-2);font-size:14px;font-weight:600;cursor:pointer;transition:background .25s var(--ease),color .25s}.nm-switch button:hover{color:var(--tx)}.nm-switch button[aria-pressed=true]{background:var(--tx);color:#17110b}.flow-card h3,.flow-card p{transition:opacity .35s var(--ease)}.flow.swap .flow-card h3,.flow.swap .flow-card p{opacity:0}@media (max-width:640px){.nm-switch{display:grid;grid-template-columns:1fr 1fr;width:100%}.nm-switch button{padding:11px 8px;font-size:13px}}
 .nomiss-note{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:26px;color:var(--tx-2);font-size:14.5px}
 .nomiss-note span{display:inline-flex;align-items:center;gap:8px}
 .nomiss-note svg{width:16px;height:16px;color:var(--acc)}
@@ -265,7 +265,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--tx-3);font-si
 .talk{padding:110px 0 60px}
 /* Essayer Vigie : démo vocale en direct */
 .try{padding:30px 0 110px}
-.try-card{display:grid;grid-template-columns:1.05fr .95fr;border:1px solid var(--line-2);border-radius:28px;overflow:hidden;background:radial-gradient(90% 120% at 100% 0%,rgba(201,169,110,.12),transparent 60%),var(--panel)}
+.try-card{display:grid;grid-template-columns:1.05fr .95fr;border:1px solid var(--line-2);border-radius:28px;overflow:hidden;background:radial-gradient(90% 120% at 100% 0%,rgba(216,166,92,.12),transparent 60%),var(--panel)}
 .try-copy{padding:56px 56px 52px}
 .try-kicker{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
 .try h2{margin-top:14px;font-size:clamp(34px,4.2vw,58px);letter-spacing:-.04em;line-height:1}
@@ -273,12 +273,12 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--tx-3);font-si
 .try .lede{margin-top:18px;max-width:46ch}
 .try-ideas{margin-top:26px;display:flex;flex-direction:column;gap:10px}
 .try-ideas p{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--tx-3);font-weight:600}
-.try-ideas span{display:inline-block;align-self:flex-start;padding:9px 14px;border-radius:14px 14px 14px 4px;background:#1b1f24;border:1px solid var(--line-2);color:var(--tx);font-size:14.5px}
+.try-ideas span{display:inline-block;align-self:flex-start;padding:9px 14px;border-radius:14px 14px 14px 4px;background:#281e14;border:1px solid var(--line-2);color:var(--tx);font-size:14.5px}
 .try-note{margin-top:24px;font-size:13px;color:var(--tx-3)}
 .try-stage{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:48px 40px;border-left:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.015),transparent)}
 .orb-wrap{position:relative;width:190px;height:190px;display:grid;place-items:center;margin-bottom:6px}
-.orb{width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 34% 28%,#f6e3b8 0%,#d9bb80 28%,#c9a96e 50%,#6d5631 86%);box-shadow:0 0 60px rgba(201,169,110,.35),inset -10px -16px 30px rgba(0,0,0,.35);transform:scale(var(--v,1));transition:transform .12s linear;animation:orbBreath 4.5s ease-in-out infinite}
-.orb-wrap::before,.orb-wrap::after{content:"";position:absolute;inset:14px;border-radius:50%;border:1px solid rgba(201,169,110,.35);opacity:0}
+.orb{width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 34% 28%,#f6e3b8 0%,#d9bb80 28%,#d8a65c 50%,#6d5631 86%);box-shadow:0 0 60px rgba(216,166,92,.35),inset -10px -16px 30px rgba(0,0,0,.35);transform:scale(var(--v,1));transition:transform .12s linear;animation:orbBreath 4.5s ease-in-out infinite}
+.orb-wrap::before,.orb-wrap::after{content:"";position:absolute;inset:14px;border-radius:50%;border:1px solid rgba(216,166,92,.35);opacity:0}
 [data-state="speaking"] .orb-wrap::before,[data-state="speaking"] .orb-wrap::after{animation:orbRing 1.8s ease-out infinite}
 [data-state="speaking"] .orb-wrap::after{animation-delay:.9s}
 [data-state="speaking"] .orb,[data-state="listening"] .orb{animation:none}
@@ -296,8 +296,8 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--tx-3);font-si
 .try-log{width:100%;max-width:420px;max-height:200px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;margin-top:6px}
 .try-log:empty{display:none}
 .try-log div{font-size:14px;line-height:1.4;padding:9px 13px;border-radius:14px;max-width:88%}
-.try-log .u{align-self:flex-end;background:#22252a;color:var(--tx)}
-.try-log .a{align-self:flex-start;background:rgba(201,169,110,.14);border:1px solid rgba(201,169,110,.28);color:var(--tx)}
+.try-log .u{align-self:flex-end;background:#30261b;color:var(--tx)}
+.try-log .a{align-self:flex-start;background:rgba(216,166,92,.14);border:1px solid rgba(216,166,92,.28);color:var(--tx)}
 .try-log .p{opacity:.65}
 .try-err{font-size:14px;color:var(--warn);text-align:center;max-width:360px;min-height:0}
 @media (max-width:980px){.try-card{grid-template-columns:1fr}.try-copy{padding:36px 26px 10px}.try-stage{border-left:0;border-top:1px solid var(--line);padding:36px 22px 40px}}
@@ -309,7 +309,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--tx-3);font-si
 .talk-list li{display:grid;grid-template-columns:22px 1fr;gap:10px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15.5px;color:var(--tx)}
 .talk-list li small{display:block;color:var(--tx-2);font-size:14px;margin-top:2px}
 .talk-list svg{width:16px;height:16px;margin-top:4px;color:var(--acc)}
-.chat-card{position:relative;padding:22px 22px 24px;border-radius:24px;background:linear-gradient(170deg,#14171b,#0c0e10);border:1px solid var(--line-2);box-shadow:0 40px 90px -40px rgba(0,0,0,.9),0 0 0 1px rgba(201,169,110,.05)}
+.chat-card{position:relative;padding:22px 22px 24px;border-radius:24px;background:linear-gradient(170deg,#20180f,#130e0a);border:1px solid var(--line-2);box-shadow:0 40px 90px -40px rgba(0,0,0,.9),0 0 0 1px rgba(216,166,92,.05)}
 .chat-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;margin-bottom:16px;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--tx-3)}
 .chat-top .live{font-size:12.5px}
 .wave{display:inline-flex;gap:3px;align-items:center;height:14px}
@@ -321,25 +321,25 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--tx-3);font-si
 .chat .msg em{font-style:normal;color:var(--acc-2)}
 .chat .msg.agent em{color:#5c3f0c;font-weight:600}
 .chat .msg.hidden{display:none}
-.typing{align-self:flex-start;display:inline-flex;gap:4px;padding:12px 14px;border-radius:18px;background:#1c2026}
+.typing{align-self:flex-start;display:inline-flex;gap:4px;padding:12px 14px;border-radius:18px;background:#2a2016}
 .typing.me{align-self:flex-end;background:#e9eaeb}
 .typing i{width:6px;height:6px;border-radius:50%;background:var(--tx-3);animation:tp 1s infinite}
 .typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
 @keyframes tp{50%{opacity:.25;transform:translateY(-2px)}}
 .chat-foot{margin-top:14px;font-size:11.5px;color:var(--tx-3)}
 .replay{border:1px solid var(--line-2);background:none;color:var(--tx-2);border-radius:999px;padding:10px 16px;min-height:40px;font-size:13px;cursor:pointer}
-.replay:hover{color:var(--tx);border-color:#4a515a}
+.replay:hover{color:var(--tx);border-color:#5a4a38}
 @media (max-width:980px){.talk-grid{grid-template-columns:1fr;gap:36px}.chat{min-height:0}}
 
 /* statement */
 .statement{padding:140px 0}
 .big-words{margin:0;font:600 clamp(34px,4.6vw,64px)/1.08 "Inter Tight",sans-serif;letter-spacing:-.04em;max-width:22ch}
-.big-words span{color:#2c3036;transition:color .35s}
+.big-words span{color:#40321f;transition:color .35s}
 .big-words span.lit{color:var(--tx)}
 .big-words span.gold.lit{color:var(--acc-2)}
 @media (max-width:980px){
  .agent-grid{grid-template-columns:1fr;gap:0}
- .agent-stage{height:50vh;top:64px;z-index:2;background:linear-gradient(var(--bg) 90%,rgba(10,11,13,0))}
+ .agent-stage{height:50vh;top:64px;z-index:2;background:linear-gradient(var(--bg) 90%,rgba(18,13,9,0))}
  .phone3d{transform:scale(.52) rotateY(var(--ry,-18deg)) rotateX(var(--rx,6deg))}
  .phone-halo{width:320px;height:320px}
  .cap{opacity:.5;min-height:44vh;justify-content:flex-start;padding-top:2vh}
@@ -349,7 +349,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--tx-3);font-si
 
 @media (max-width:980px){
  .nav-links{display:none}.menu-btn{display:inline-flex}.nav .btn{display:none}
- .nav-links.open{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:rgba(10,11,13,.97);border-bottom:1px solid var(--line);padding:8px 24px 18px}
+ .nav-links.open{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:rgba(18,13,9,.97);border-bottom:1px solid var(--line);padding:8px 24px 18px}
  .nav-links.open a{padding:13px 0;border-bottom:1px solid var(--line);font-size:16px;color:var(--tx)}
  .sec-head,.suite-grid,.panel,.faq{grid-template-columns:1fr;gap:32px}
  .steps{grid-template-columns:1fr 1fr}.step:nth-child(3){padding-left:0;border-left:0}
@@ -364,7 +364,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--tx-3);font-si
  .hero-art{position:relative;inset:auto;height:62vw;min-height:280px;margin:72px 0 -40px}
  .hero-art img{object-position:72% 50%}
  .hero{flex-direction:column;align-items:stretch}
- .hero::before{background:linear-gradient(0deg,var(--bg) 38%,rgba(10,11,13,0) 62%)}
+ .hero::before{background:linear-gradient(0deg,var(--bg) 38%,rgba(18,13,9,0) 62%)}
  .hero h1{font-size:44px}
  .hero .lede{font-size:16px}
  .pillars{grid-template-columns:1fr}.pillar,.pillar+.pillar{padding:24px 0;border-left:0;border-bottom:1px solid var(--line)}
@@ -386,7 +386,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--tx-3);font-si
 .tools-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:26px}
 .tools-lbl{font-size:14px;color:var(--tx-2)}
 .tools{display:flex;flex-wrap:wrap;gap:8px}
-.tool{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(15,17,20,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);font-size:13px;color:var(--tx)}
+.tool{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(25,18,12,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);font-size:13px;color:var(--tx)}
 .tool svg{width:15px;height:15px;color:var(--acc-2)}
 .tool.more{color:var(--tx-2)}
 .suite-art{transform:none!important}.suite .suite-grid{align-items:start}@media (min-width:901px){.suite .suite-art{position:sticky;top:120px}}
@@ -397,11 +397,11 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--tx-3);font-si
 @keyframes seqIn{to{opacity:1;transform:none;filter:none}}
 @media (prefers-reduced-motion:reduce){.hero .lede.seq span{animation:none;opacity:1;transform:none;filter:none}}
 @media (max-width:640px){.hero .lede.seq{font-size:17px}}
-.cform{max-width:640px;margin:40px auto 0;text-align:left;display:grid;gap:14px;padding:30px;border:1px solid var(--line-2);border-radius:18px;background:rgba(20,23,27,.75);backdrop-filter:blur(8px)}
+.cform{max-width:640px;margin:40px auto 0;text-align:left;display:grid;gap:14px;padding:30px;border:1px solid var(--line-2);border-radius:18px;background:rgba(32,24,15,.75);backdrop-filter:blur(8px)}
 .cform .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .cform label{display:grid;gap:7px;font-size:13.5px;color:var(--tx-2);font-weight:500}
 .cform .lt{font-weight:500}.cform .lt i{font-style:normal;color:var(--tx-3);font-weight:400}
-.cform input,.cform select,.cform textarea{font:inherit;font-size:15px;color:var(--tx);background:#0d0f12;border:1px solid var(--line-2);border-radius:10px;padding:12px 14px;outline:none;transition:border-color .2s}
+.cform input,.cform select,.cform textarea{font:inherit;font-size:15px;color:var(--tx);background:#17110b;border:1px solid var(--line-2);border-radius:10px;padding:12px 14px;outline:none;transition:border-color .2s}
 .cform textarea{resize:vertical}
 .cform input:focus,.cform select:focus,.cform textarea:focus{border-color:var(--acc)}
 .cform .consent{margin:2px 0 0;font-size:12.5px;color:var(--tx-3)}.cform .consent a{color:var(--tx-2);text-decoration:underline}
@@ -417,11 +417,11 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--tx-3);font-si
 .fbottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px;color:var(--tx-3)}.fbottom a{color:var(--tx-3)}.fbottom a:hover{color:var(--tx)}
 @media (max-width:820px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}}
 @media (min-width:641px){.fbottom{padding-right:190px}}
-.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.price{border:1px solid var(--line);border-radius:18px;padding:26px 24px;background:rgba(255,255,255,.02)}.price.soft{background:transparent;border-style:dashed}.price .amount{margin:14px 0 6px;color:var(--mut,#9aa0a6)}.price .amount b{font-size:40px;color:var(--fg,#fff);font-weight:600;letter-spacing:-.02em;margin-right:6px}.price ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:9px}.price li{padding-left:20px;position:relative;line-height:1.45}.price li:before{content:"";position:absolute;left:2px;top:.55em;width:7px;height:7px;border-radius:50%;background:var(--acc)}.price-note{margin-top:16px;font-size:13px;opacity:.7}@media (max-width:900px){.prices{grid-template-columns:1fr}}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.price{border:1px solid var(--line);border-radius:18px;padding:26px 24px;background:rgba(255,255,255,.02)}.price.soft{background:transparent;border-style:dashed}.price .amount{margin:14px 0 6px;color:var(--mut,#b3a593)}.price .amount b{font-size:40px;color:var(--fg,#fff);font-weight:600;letter-spacing:-.02em;margin-right:6px}.price ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:9px}.price li{padding-left:20px;position:relative;line-height:1.45}.price li:before{content:"";position:absolute;left:2px;top:.55em;width:7px;height:7px;border-radius:50%;background:var(--acc)}.price-note{margin-top:16px;font-size:13px;opacity:.7}@media (max-width:900px){.prices{grid-template-columns:1fr}}
 .roi{margin-top:34px;border:1px solid var(--line);border-radius:18px;padding:26px 24px}.roi h3{margin:0 0 4px}.roi-sub,.roi-note{opacity:.7;font-size:14px;margin:4px 0}.roi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0}.roi label{display:flex;flex-direction:column;gap:6px;font-size:14px;opacity:.9}.roi input,.roi select{background:transparent;color:inherit;border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit}.roi select option{color:#111}.roi-out{font-size:20px;margin:10px 0}.roi-out b{color:var(--acc)}@media (max-width:900px){.roi-grid{grid-template-columns:1fr 1fr}}@media (max-width:520px){.roi-grid{grid-template-columns:1fr}}
 .offer{margin:26px 0 0;padding:14px 18px;border:1px solid var(--acc);border-radius:14px;display:inline-block;font-size:15px}.offer b{color:var(--acc)}.perday{margin:0 0 4px;color:var(--acc);font-weight:600;font-size:15px}.price-cta{margin-top:22px;display:inline-flex}.price{display:flex;flex-direction:column}.price .tag{align-self:flex-start}.price ul{flex:1;align-content:start}.price-cta{align-self:flex-start}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Vigie se connecte-t-il à mes outils ?", "acceptedAnswer": {"@type": "Answer", "text": "Vos clients appellent votre numéro habituel, renvoyé vers Vigie quand la ligne est occupée, sans réponse ou en dehors des horaires. Nous réglons ce renvoi avec vous, sur votre standard ou chez votre opérateur. Pour un restaurant, les réservations sont enregistrées dans le registre Vigie (capacité, horaires, liste d’attente). Pour un hôtel, Vigie réserve dans le contingent de chambres que vous lui confiez. Dans les deux cas, votre équipe est prévenue tout de suite et reporte la réservation dans son propre outil. La connexion directe à Mews est développée et testée sur l’environnement de démonstration de Mews ; notre partenariat est en cours de validation."}}, {"@type": "Question", "name": "Vigie remplace-t-il quelqu’un de l’équipe ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Il prend le premier échange sur les demandes prévues, quand personne n’est disponible. Votre équipe garde le contact avec les clients et toutes les décisions."}}, {"@type": "Question", "name": "Mes clients vont-ils raccrocher en entendant une IA ?", "acceptedAnswer": {"@type": "Answer", "text": "Certains préfèrent parler à une personne, et Vigie ne le cache pas : il se présente comme l’assistant IA de l’établissement. Le premier mois offert sert à le mesurer chez vous : le bilan indique le nombre d’appels pris et de réservations ou demandes enregistrées."}}, {"@type": "Question", "name": "Le client peut-il demander à parler à quelqu’un ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui : Vigie prend le message et prévient tout de suite l’équipe, qui rappelle."}}, {"@type": "Question", "name": "Et s’il se trompe ?", "acceptedAnswer": {"@type": "Answer", "text": "Vigie est conçu pour n’annoncer une réservation qu’une fois enregistrée, et chaque appel est résumé pour votre équipe, qui garde la décision. Une question hors de son cadre est transmise."}}, {"@type": "Question", "name": "Pourquoi confier mon téléphone à un service qui démarre ?", "acceptedAnswer": {"@type": "Answer", "text": "Parce que vous ne prenez aucun risque. Le premier mois est offert, sans carte bancaire, et le service s’arrête seul sans accord écrit de votre part. Vous gardez votre numéro : il suffit de couper le renvoi d’appel pour revenir à la situation d’avant. Et vous traitez directement avec le fondateur, qui configure Vigie avec vous et ajuste ses réponses à votre demande."}}, {"@type": "Question", "name": "Que deviennent les données de mes clients ?", "acceptedAnswer": {"@type": "Answer", "text": "Aucun enregistrement audio n’est conservé. Les résumés d’appels sont effacés automatiquement après 90 jours. Un accord de traitement des données (RGPD) est signé avec l’établissement avant la mise en service ; l’établissement reste maître de ses données."}}, {"@type": "Question", "name": "Et si Vigie tombe en panne ?", "acceptedAnswer": {"@type": "Answer", "text": "Un repli est prévu : si Vigie ne répond pas, l’appel est renvoyé vers le numéro de votre choix ou vers un message demandant de rappeler. Nous le testons avec vous avant la mise en service. Chaque appel est aussi limité à 8 minutes."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Vigie se connecte-t-il à mes outils ?", "acceptedAnswer": {"@type": "Answer", "text": "Vos clients appellent votre numéro habituel, renvoyé vers Vigie quand la ligne est occupée, sans réponse ou en dehors des horaires. Nous réglons ce renvoi avec vous, sur votre standard ou chez votre opérateur. Pour un restaurant, les réservations sont enregistrées dans le registre Vigie (capacité, horaires, liste d’attente). Pour un hôtel, Vigie réserve dans le contingent de chambres que vous lui confiez. Dans les deux cas, votre équipe est prévenue tout de suite et reporte la réservation dans son propre outil. La connexion directe à Mews est développée et testée sur l’environnement de démonstration de Mews ; notre partenariat est en cours de validation."}}, {"@type": "Question", "name": "Vigie remplace-t-il quelqu’un de l’équipe ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Il prend le premier échange sur les demandes prévues, quand personne n’est disponible. Votre équipe garde le contact avec les clients et toutes les décisions."}}, {"@type": "Question", "name": "Mes clients vont-ils raccrocher en entendant une IA ?", "acceptedAnswer": {"@type": "Answer", "text": "Certains préfèrent parler à une personne, et Vigie ne le cache pas : il se présente comme l’assistant IA de l’établissement. Le premier mois offert sert à le mesurer chez vous : le bilan indique le nombre d’appels pris et de réservations ou demandes enregistrées."}}, {"@type": "Question", "name": "Le client peut-il demander à parler à quelqu’un ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui : Vigie prend le message et prévient tout de suite l’équipe, qui rappelle."}}, {"@type": "Question", "name": "Et s’il se trompe ?", "acceptedAnswer": {"@type": "Answer", "text": "Vigie est conçu pour n’annoncer une réservation qu’une fois enregistrée, et chaque appel est résumé pour votre équipe, qui garde la décision. Une question hors de son cadre est transmise."}}, {"@type": "Question", "name": "Pourquoi confier mon téléphone à un service qui démarre ?", "acceptedAnswer": {"@type": "Answer", "text": "Parce que vous ne prenez aucun risque. Le premier mois est offert, sans carte bancaire, et le service s’arrête seul sans accord écrit de votre part. Vous gardez votre numéro : il suffit de couper le renvoi d’appel pour revenir à la situation d’avant. Et vous traitez directement avec l’un des fondateurs, qui configure Vigie avec vous et ajuste ses réponses à votre demande."}}, {"@type": "Question", "name": "Que deviennent les données de mes clients ?", "acceptedAnswer": {"@type": "Answer", "text": "Aucun enregistrement audio n’est conservé. Les résumés d’appels sont effacés automatiquement après 90 jours. Un accord de traitement des données (RGPD) est signé avec l’établissement avant la mise en service ; l’établissement reste maître de ses données."}}, {"@type": "Question", "name": "Et si Vigie tombe en panne ?", "acceptedAnswer": {"@type": "Answer", "text": "Un repli est prévu : si Vigie ne répond pas, l’appel est renvoyé vers le numéro de votre choix ou vers un message demandant de rappeler. Nous le testons avec vous avant la mise en service. Chaque appel est aussi limité à 8 minutes."}}]}</script>
 <style id="v2">/* v2 (28 nov) : palette plus chaude, davantage de vraies photos */
 :root{--bg:#0b0a08;--bg-2:#12100e;--panel:#18150f;--line:#25211a;--line-2:#352f24;--tx-2:#b1aba0;--tx-3:#8b8478}
 html,body{background:var(--bg)}
@@ -442,9 +442,9 @@ html,body{background:var(--bg)}
 .statement::before{content:"";position:absolute;inset:0;z-index:-2;background:url(photos/toits-paris-1600.webp) center 45%/cover}
 .statement::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(11,10,8,.9) 0%,rgba(11,10,8,.7) 55%,rgba(11,10,8,.4) 100%),linear-gradient(180deg,var(--bg) 0%,rgba(11,10,8,0) 24%,rgba(11,10,8,0) 76%,var(--bg) 100%)}
 .big-words span{color:rgba(236,237,238,.3)}
-.final{position:relative;isolation:isolate;padding-top:190px;background:radial-gradient(60% 40% at 50% 100%,rgba(201,169,110,.14),transparent 70%),var(--bg)}
+.final{position:relative;isolation:isolate;padding-top:190px;background:radial-gradient(60% 40% at 50% 100%,rgba(216,166,92,.14),transparent 70%),var(--bg)}
 .final::before{content:"";position:absolute;left:0;right:0;top:0;height:470px;z-index:-1;background:linear-gradient(180deg,var(--bg) 0%,rgba(11,10,8,.5) 26%,rgba(11,10,8,.74) 62%,var(--bg) 96%),url(photos/brasserie-nuit-1600.webp) center top/100% auto no-repeat}
-.prices .price:first-child{border-color:rgba(201,169,110,.5);background:linear-gradient(180deg,rgba(201,169,110,.1),rgba(201,169,110,.02) 42%)}
+.prices .price:first-child{border-color:rgba(216,166,92,.5);background:linear-gradient(180deg,rgba(216,166,92,.1),rgba(216,166,92,.02) 42%)}
 @media (max-width:640px){.statement{padding:110px 0}.final{padding-top:100px}.final::before{height:300px;background-size:auto,auto 640px}}
 </style>
 <style id="v3">/* v3 (3 déc) : titre plus clair, démo remontée, barre d’action sur mobile, images de fond allégées */
@@ -486,9 +486,9 @@ details p a{color:var(--tx);text-decoration:underline;text-underline-offset:3px}
 .kick{display:inline-block;margin-bottom:14px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--acc-2)}
 .nav-links a[aria-current=page]{color:var(--tx)}
 /* repères « à compléter » : informations que l’équipe doit fournir */
-.todo{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border:1.5px dashed var(--acc);border-radius:9px;background:rgba(201,169,110,.07);color:var(--acc-2);font:600 13px/1.3 Inter,sans-serif;letter-spacing:0;text-align:left}
+.todo{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border:1.5px dashed var(--acc);border-radius:9px;background:rgba(216,166,92,.07);color:var(--acc-2);font:600 13px/1.3 Inter,sans-serif;letter-spacing:0;text-align:left}
 .todo::before{content:"À compléter";flex:none;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#1a1509;background:var(--acc);padding:3px 7px;border-radius:5px}
-.todo-block{padding:30px;border:1.5px dashed var(--acc);border-radius:18px;background:rgba(201,169,110,.05)}
+.todo-block{padding:30px;border:1.5px dashed var(--acc);border-radius:18px;background:rgba(216,166,92,.05)}
 .todo-block p{margin:14px 0 0;color:var(--tx-2);max-width:70ch}
 /* parcours en trois temps */
 .jflow{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
@@ -510,7 +510,7 @@ details p a{color:var(--tx);text-decoration:underline;text-underline-offset:3px}
 .metier .btn{align-self:flex-start}
 .page-prices .prices{grid-template-columns:1fr 1.25fr}
 .site-prices .prices{grid-template-columns:1.1fr .9fr}
-.site-prices .price .amount{margin:6px 0 4px}
+.site-prices .price .amount{margin:6px 0 4px}.site-prices .price .amount b{margin-right:0}
 .site-prices .sec-head .todo{margin-top:6px}
 /* exemples illustratifs de sites (dessinés en CSS, sans image de client) */
 .browser{container-type:inline-size;border-radius:14px;overflow:hidden;border:1px solid var(--line-2);background:#fff;box-shadow:0 30px 80px -24px rgba(0,0,0,.75)}
@@ -550,7 +550,7 @@ details p a{color:var(--tx);text-decoration:underline;text-underline-offset:3px}
 .ba{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:72px;align-items:start}
 .ba figure{margin:0}
 .ba figcaption{display:flex;align-items:center;gap:10px;margin-bottom:14px;font-size:14px;color:var(--tx-2)}
-.ba figcaption b{padding:4px 11px;border-radius:999px;font:600 12.5px "Inter Tight",sans-serif;background:#23272d;color:var(--tx-2)}
+.ba figcaption b{padding:4px 11px;border-radius:999px;font:600 12.5px "Inter Tight",sans-serif;background:#32281c;color:var(--tx-2)}
 .ba .is-new figcaption b{background:var(--acc);color:#1a1509}
 .ba-note{margin:18px 0 0;font-size:12.5px;color:var(--tx-3)}
 .sitephone{container-type:inline-size;width:100%;max-width:320px;margin:0 auto}
@@ -575,7 +575,7 @@ details p a{color:var(--tx);text-decoration:underline;text-underline-offset:3px}
 .sp-gal{display:grid;grid-template-columns:1fr 1fr;gap:.6em;margin-top:1em}
 .sp-gal img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:.9em}
 .hero-site{position:absolute;z-index:0;top:50%;right:max(6vw,calc((100vw - 1240px)/2 + 40px));width:clamp(250px,21vw,320px);transform:translateY(-46%) rotate(3deg);pointer-events:none}
-.hero-site::before{content:"";position:absolute;inset:8% -30% 0 -30%;background:radial-gradient(closest-side,rgba(201,169,110,.28),rgba(201,169,110,.08) 55%,transparent);filter:blur(18px);z-index:-1}
+.hero-site::before{content:"";position:absolute;inset:8% -30% 0 -30%;background:radial-gradient(closest-side,rgba(216,166,92,.28),rgba(216,166,92,.08) 55%,transparent);filter:blur(18px);z-index:-1}
 .site-art{position:relative;margin:0;padding-bottom:12%}
 .site-art .browser{width:86%}
 .site-art .sitephone{position:absolute;right:0;bottom:6%;width:30%;max-width:none}
@@ -583,12 +583,25 @@ details p a{color:var(--tx);text-decoration:underline;text-underline-offset:3px}
 .offer-art{position:relative;margin:0;padding-bottom:34px}
 .offer-art figcaption{left:50%;transform:translateX(-50%);white-space:nowrap}
 .sitesec .modules{margin-top:30px}
-.sitesec .from-site{margin:26px 0 0}
+.sitesec .from-site{margin:26px 0 0;color:var(--tx-2)}.sitesec .from-site b{font-size:26px;color:var(--tx);letter-spacing:-.02em}
 /* renvoi vers l’offre sites depuis les pages métiers */
 .xsell{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;padding:36px 40px;border:1px solid #3b3426;border-radius:24px;background:linear-gradient(160deg,#1b1810,#0f0e0b)}
 .xsell .kick{margin-bottom:8px}
 .xsell h3{font-size:30px;letter-spacing:-.03em}
 .xsell p{margin:10px 0 0;color:var(--tx-2);max-width:62ch}
+/* qui sommes-nous */
+.about{padding:160px 0 110px}
+.about h1{font-size:clamp(42px,5vw,72px);line-height:1;letter-spacing:-.045em}
+.about>.wrap>.lede{font-size:19px;max-width:62ch;margin-top:22px}
+.team{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:56px}
+.member{padding:34px;border:1px solid var(--line-2);border-radius:26px;background:var(--bg-2)}
+.member img{display:block;width:132px;height:132px;border-radius:50%;object-fit:cover;border:1px solid var(--line-2)}
+.member h2{margin-top:22px;font-size:30px;line-height:1.1;letter-spacing:-.03em}
+.member .role{margin:8px 0 0;color:var(--acc-2);font-weight:600;font-size:14px}
+.member p{margin:14px 0 0;color:var(--tx-2)}
+.member .li{display:inline-block;margin-top:18px;color:var(--tx);font-weight:600;font-size:14.5px;text-decoration:underline;text-underline-offset:4px}
+.about .pillars{margin-top:64px}
+@media (max-width:820px){.team{grid-template-columns:1fr}.about{padding:120px 0 72px}.member{padding:26px 22px}}
 @media (min-width:901px){.sitesec .offer-art{position:sticky;top:120px}}
 @media (max-width:1180px){.hero-site{display:none}}
 @media (max-width:980px){.jflow{grid-template-columns:1fr}.site-art{max-width:620px}.chap{padding-top:72px}}
@@ -601,9 +614,9 @@ details p a{color:var(--tx);text-decoration:underline;text-underline-offset:3px}
 <a class="skip" href="#main">Aller au contenu</a>
 <header class="nav" id="nav">
  <div class="wrap nav-row">
-  <a class="brand" href="index.html" aria-label="Vigie, accueil"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 5l9 15 9-15" stroke="#ecedee" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="8.5" r="2.2" fill="#c9a96e"/></svg>Vigie</a>
+  <a class="brand" href="index.html" aria-label="Vigie, accueil"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 5l9 15 9-15" stroke="#f5ede1" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="8.5" r="2.2" fill="#d8a65c"/></svg>Vigie</a>
   <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
-   <a href="index.html#essayer">Démo</a><a href="hotels.html" aria-current="page">Hôtels</a><a href="restaurants.html">Restaurants</a><a href="sites-web.html">Sites web</a><a href="faq.html">FAQ</a>
+   <a href="index.html#essayer">Démo</a><a href="hotels.html" aria-current="page">Hôtels</a><a href="restaurants.html">Restaurants</a><a href="sites-web.html">Sites web</a><a href="qui-sommes-nous.html">Qui sommes-nous</a><a href="faq.html">FAQ</a>
   </nav>
   <a class="btn btn-primary" href="#contact">Demander un appel</a>
   <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 6h14M3 14h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
@@ -786,7 +799,7 @@ details p a{color:var(--tx);text-decoration:underline;text-underline-offset:3px}
      <div class="screen">
       <div class="island"></div>
       <div class="screen-head"><span class="live"><i></i><b id="screenStatus">Appel en cours</b></span><span class="time" id="screenTime">19:42</span></div>
-      <div class="screen-title"><strong>Votre restaurant</strong><small>Réceptionniste Vigie</small></div>
+      <div class="screen-title"><strong>Votre hôtel</strong><small>Réceptionniste Vigie</small></div>
       <div class="convo" id="convo"></div>
      </div>
     </div>
@@ -851,7 +864,7 @@ details p a{color:var(--tx);text-decoration:underline;text-underline-offset:3px}
      <li>Sans engagement : résiliable par simple e-mail, sept jours avant la fin du mois</li>
      <li>SMS liés aux réservations inclus</li>
      <li>Aucune commission avec l’abonnement</li>
-     <li>Un seul interlocuteur : le fondateur, joignable directement</li>
+     <li>Un seul interlocuteur : l’un des fondateurs, joignable directement</li>
      <li>Bilan chiffré chaque mois</li>
      <li>Vos données vous sont remises sur demande, puis effacées sous 30 jours</li>
      <li>Si Vigie est indisponible, un renvoi vers votre équipe ou un message d’attente est prévu</li>
@@ -914,7 +927,7 @@ details p a{color:var(--tx);text-decoration:underline;text-underline-offset:3px}
    <details><summary>Mes clients vont-ils raccrocher en entendant une IA ?</summary><p>Certains préfèrent parler à une personne, et Vigie ne le cache pas : il se présente comme l’assistant IA de l’établissement. Le premier mois offert sert à le mesurer chez vous : le bilan indique le nombre d’appels pris et de réservations ou demandes enregistrées.</p></details>
    <details><summary>Le client peut-il demander à parler à quelqu’un ?</summary><p>Oui : Vigie prend le message et prévient tout de suite l’équipe, qui rappelle.</p></details>
    <details><summary>Et s’il se trompe ?</summary><p>Vigie est conçu pour n’annoncer une réservation qu’une fois enregistrée, et chaque appel est résumé pour votre équipe, qui garde la décision. Une question hors de son cadre est transmise.</p></details>
-   <details><summary>Pourquoi confier mon téléphone à un service qui démarre ?</summary><p>Parce que vous ne prenez aucun risque. Le premier mois est offert, sans carte bancaire, et le service s’arrête seul sans accord écrit de votre part. Vous gardez votre numéro : il suffit de couper le renvoi d’appel pour revenir à la situation d’avant. Et vous traitez directement avec le fondateur, qui configure Vigie avec vous et ajuste ses réponses à votre demande.</p></details>
+   <details><summary>Pourquoi confier mon téléphone à un service qui démarre ?</summary><p>Parce que vous ne prenez aucun risque. Le premier mois est offert, sans carte bancaire, et le service s’arrête seul sans accord écrit de votre part. Vous gardez votre numéro : il suffit de couper le renvoi d’appel pour revenir à la situation d’avant. Et vous traitez directement avec l’un des fondateurs, qui configure Vigie avec vous et ajuste ses réponses à votre demande.</p></details>
    <details><summary>Que deviennent les données de mes clients ?</summary><p>Aucun enregistrement audio n’est conservé. Les résumés d’appels sont effacés automatiquement après 90 jours. Un accord de traitement des données (RGPD) est signé avec l’établissement avant la mise en service ; l’établissement reste maître de ses données.</p></details>
    <details><summary>Et si Vigie tombe en panne ?</summary><p>Un repli est prévu : si Vigie ne répond pas, l’appel est renvoyé vers le numéro de votre choix ou vers un message demandant de rappeler. Nous le testons avec vous avant la mise en service. Chaque appel est aussi limité à 8 minutes.</p></details>
    <p class="faq-more"><a href="/faq.html">Voir toutes les questions</a></p>
@@ -935,7 +948,7 @@ details p a{color:var(--tx);text-decoration:underline;text-underline-offset:3px}
  <div class="wrap reveal">
   <h2>Essayez Vigie un mois, gratuitement.</h2>
   <p class="lede">Demandez un appel de 15 minutes pour voir si Vigie convient à votre établissement. Le premier mois est offert. Réponse en général sous un jour ouvré.</p>
-  <p class="lede" style="font-size:16px"><b>Votre interlocuteur est le fondateur.</b> Gabriel Fortun Cantave a conçu Vigie et le configure lui-même avec votre équipe : vos horaires, vos règles, votre ton. Il suit vos premiers appels et répond directement, par téléphone ou sur WhatsApp. Vigie est en lancement : les premiers établissements bénéficieront de réglages faits sur mesure et du premier mois offert.</p>
+  <p class="lede" style="font-size:16px"><b>Votre interlocuteur est l’un des fondateurs.</b> Gabriel Fortun Cantave a conçu Vigie et le configure lui-même avec votre équipe : vos horaires, vos règles, votre ton. Il suit vos premiers appels et répond directement, par téléphone ou sur WhatsApp. Vigie est en lancement : les premiers établissements bénéficieront de réglages faits sur mesure et du premier mois offert.</p>
   <form class="cform" name="contact" method="POST" action="https://vigiedigital.netlify.app/merci.html">
    <input type="hidden" name="form-name" value="contact">
    <p class="hp" aria-hidden="true"><label>Ne pas remplir <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
@@ -948,7 +961,7 @@ details p a{color:var(--tx);text-decoration:underline;text-underline-offset:3px}
     <label>Téléphone<input name="telephone" type="tel" autocomplete="tel" required></label>
    </div>
    <div class="row">
-    <label>Votre demande concerne<select name="offre" required><option value="">Choisir…</option><option selected>Le réceptionniste IA</option><option>Un site web</option><option>Les deux</option></select></label>
+    <label>Votre demande concerne<select data-offre required><option value="">Choisir…</option><option selected>Le réceptionniste IA</option><option>Un site web</option><option>Les deux</option></select></label>
     <label><b class="lt">E-mail <i>(facultatif)</i></b><input name="email" type="email" autocomplete="email"></label>
    </div>
    <label><b class="lt">Votre besoin <i>(facultatif)</i></b><textarea name="message" rows="4" placeholder="Ex. : nous manquons des appels pendant les arrivées du soir."></textarea></label>
@@ -964,9 +977,9 @@ details p a{color:var(--tx);text-decoration:underline;text-underline-offset:3px}
 
 <footer class="site-foot">
  <div class="wrap fgrid">
-  <div class="fbrand"><a class="brand" href="index.html"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 5l9 15 9-15" stroke="#ecedee" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="8.5" r="2.2" fill="#c9a96e"/></svg>Vigie</a><p>Le réceptionniste IA au téléphone et le site web des hôtels et restaurants indépendants. Paris et Île-de-France.</p></div>
+  <div class="fbrand"><a class="brand" href="index.html"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 5l9 15 9-15" stroke="#f5ede1" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="8.5" r="2.2" fill="#d8a65c"/></svg>Vigie</a><p>Le réceptionniste IA au téléphone et le site web des hôtels et restaurants indépendants. Paris et Île-de-France.</p></div>
   <div><h4>Solutions</h4><a href="hotels.html">Réceptionniste IA · Hôtels</a><a href="restaurants.html">Réceptionniste IA · Restaurants</a><a href="sites-web.html">Sites web</a></div>
-  <div><h4>Vigie</h4><a href="index.html#essayer">Démo</a><a href="index.html#confidentialite">Vos données</a><a href="/faq.html">Questions fréquentes</a><a href="/cgv.html">Conditions générales de vente</a><a href="https://www.linkedin.com/company/vigiedigital" target="_blank" rel="noopener" aria-label="LinkedIn (nouvel onglet)">LinkedIn</a></div>
+  <div><h4>Vigie</h4><a href="index.html#essayer">Démo</a><a href="qui-sommes-nous.html">Qui sommes-nous</a><a href="index.html#confidentialite">Vos données</a><a href="/faq.html">Questions fréquentes</a><a href="/cgv.html">Conditions générales de vente</a><a href="https://www.linkedin.com/company/vigiedigital" target="_blank" rel="noopener" aria-label="LinkedIn (nouvel onglet)">LinkedIn</a></div>
   <div><h4>Contact</h4><a href="#contact">Demander un appel</a><a href="https://wa.me/33787211613?text=Bonjour%2C%20je%20souhaite%20en%20savoir%20plus%20sur%20Vigie%20pour%20mon%20%C3%A9tablissement." target="_blank" rel="noopener">WhatsApp</a><a href="tel:+33787211613">+33 7 87 21 16 13</a></div>
  </div>
  <div class="wrap fbottom"><span>© 2026 Gabriel Fortun Cantave · Vigie</span><span><a href="/mentions-legales.html">Mentions légales</a> · <a href="/confidentialite.html">Politique de confidentialité</a> · Photos : Unsplash</span></div>
@@ -1073,6 +1086,21 @@ fetch('https://vigiedigital.netlify.app/',{method:'POST',mode:'no-cors',headers:
 (function(){var d=document,bar=d.getElementById('mbar'),cta=d.querySelector('.hero .hero-cta'),form=d.getElementById('contact'),bgs=d.querySelectorAll('.statement,.final'),ok='IntersectionObserver' in window;
 if(bar){if(ok&&cta&&form){var seen={},io=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target===form?'form':'cta']=e.target===form?e.isIntersecting:e.intersectionRatio>=.5});bar.classList.toggle('on',!seen.cta&&!seen.form)},{threshold:[0,.5,1]});io.observe(cta);io.observe(form)}else{bar.classList.add('on')}}
 if(ok){var bio=new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('bg-in');o.unobserve(e.target)}})},{rootMargin:'1000px 0px'});bgs.forEach(function(el){bio.observe(el)})}else{bgs.forEach(function(el){el.classList.add('bg-in')})}})();
+</script>
+<script>
+/* Le choix « Votre demande concerne » est ajouté au début du message : aucun nouveau champ à déclarer pour le formulaire. */
+document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('name')!=='contact')return;var s=f.querySelector('[data-offre]'),m=f.querySelector('textarea[name="message"]');if(s&&m&&s.value&&m.value.indexOf('[Demande')!==0)m.value='[Demande\u00a0: '+s.value+'] '+m.value},true);
+</script>
+<script>
+/* Page Hôtels : l’animation du téléphone joue un exemple d’hôtel. */
+screens.splice(0,screens.length,
+ {s:'Appel transféré',t:'18:42',m:[['sys','Réception déjà en ligne · Vigie décroche'],['client','Bonsoir, vous avez un parking\u00a0?'],['agent','Bonsoir, je suis l’assistant IA de l’hôtel. Oui, un parking se trouve à 200\u00a0m. Souhaitez-vous réserver une chambre\u00a0?']]},
+ {s:'Appel en cours',t:'18:43',m:[['client','Oui, une chambre double pour vendredi et samedi.'],['agent','C’est disponible\u00a0: 260\u00a0€ les deux nuits, taxe de séjour comprise. À quel nom\u00a0?'],['client','Martin, 06 12 34 56 78.'],['sys ok','✓ Chambre réservée · ven.–sam. · 2 nuits']]},
+ {s:'Appel en cours',t:'11:05',m:[['client','Je dois décaler mon arrivée de vendredi à samedi.'],['agent','C’est fait\u00a0: arrivée samedi, départ lundi, au nom de Durand.'],['sys ok','✓ Réservation modifiée · nuit de vendredi libérée']]},
+ {s:'Appel en cours',t:'17:20',m:[['client','Vous avez une chambre pour ce soir\u00a0?'],['agent','Nous sommes complets ce soir. Je peux vous proposer demain, ou transmettre votre demande à la réception.'],['client','Transmettez, merci.'],['sys','Demande notée · la réception rappelle']]},
+ {s:'Appel entrant',t:'16:05',m:[['sys','Deux jours plus tard · numéro reconnu'],['client','Bonjour, c’est M. Martin, j’arriverai tard vendredi, vers 23\u00a0h.'],['agent','Bonjour Monsieur Martin\u00a0! C’est noté pour votre chambre double de vendredi\u00a0: arrivée vers 23\u00a0h.'],['sys ok','✓ Réservation retrouvée']]},
+ {s:'Appel terminé',t:'18:44',m:[['sys','Résumé pour la réception'],['agent','Martin · ven.–sam. · chambre double · 06 12 34 56 78'],['sys ok','✓ Ajouté aux réservations']]});
+curStep=-1;showStep(0);
 </script>
 </body>
 </html>
