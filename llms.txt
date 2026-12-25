@@ -1,0 +1,24 @@
+# Vigie Digital
+
+> Vigie Digital est un réceptionniste IA au téléphone et un créateur de sites web pour les hôtels et restaurants indépendants à Paris et en Île-de-France. Il décroche quand l’équipe est occupée, réserve la chambre ou la table pendant l’appel et prévient l’équipe. Premier mois offert, sans engagement.
+
+## Pages
+
+- [Accueil](https://vigiedigital.fr/): présentation de Vigie Digital, réceptionniste IA au téléphone et sites web pour hôtels et restaurants à Paris.
+- [Réceptionniste IA pour les hôtels](https://vigiedigital.fr/hotels.html): arrivées, réception occupée, nuit et week-end, connexion Mews. 149 € par mois, premier mois offert.
+- [Réceptionniste IA pour les restaurants](https://vigiedigital.fr/restaurants.html): réservations pendant le service, changements, liste d’attente, allergies et grands groupes. 99 € par mois, premier mois offert.
+- [Sites web pour hôtels et restaurants](https://vigiedigital.fr/sites-web.html): création ou refonte du site web de l’établissement, rapide et lisible sur téléphone.
+- [Qui sommes-nous](https://vigiedigital.fr/qui-sommes-nous.html): Gabriel Fortun Cantave et Alexandre Jimenez, cofondateurs, novembre 2026.
+- [Questions fréquentes](https://vigiedigital.fr/faq.html): prix, fonctionnement, données personnelles, démarrage.
+- [Conditions générales de vente](https://vigiedigital.fr/cgv.html)
+- [Politique de confidentialité](https://vigiedigital.fr/confidentialite.html)
+- [Mentions légales](https://vigiedigital.fr/mentions-legales.html)
+
+## Faits clés
+
+- Service : réceptionniste IA au téléphone, en français et en anglais, qui prend les réservations, répond aux questions pratiques et transmet un résumé de chaque appel.
+- Prix : 149 € par mois pour un hôtel, 99 € par mois pour un restaurant, premier mois offert, sans engagement, sans commission sur les réservations.
+- Minutes incluses : 500 minutes par mois pour un hôtel, 800 minutes par mois pour un restaurant, puis 0,15 € par minute.
+- Téléphone : +33 7 87 21 16 13
+- Adresse : 43 rue Violet, 75015 Paris, France
+- LinkedIn : https://www.linkedin.com/company/vigiedigital
