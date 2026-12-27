@@ -1055,30 +1055,57 @@ if(FINE&&!RM){hero.addEventListener('pointermove',e=>{const r=hero.getBoundingCl
  document.querySelectorAll('.tilt').forEach(el=>{el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;el.classList.add('is-moving');el.style.setProperty('--gx',x*100+'%');el.style.setProperty('--gy',y*100+'%');const base=el===suite?'perspective(1300px) rotateX(calc(var(--sx,0)*24deg)) ':'perspective(1100px) ';el.style.transform=base+'rotateY('+((x-.5)*12)+'deg) rotateX('+((.5-y)*10)+'deg) scale(1.02)'});el.addEventListener('pointerleave',()=>{el.classList.remove('is-moving');el.style.transform=''})});}
 </script>
 <script type="module">
-const PK="ef618563-7c87-4564-9053-0326f015bd1f",AID="179fd474-1fda-4750-9ca9-b3377a86dfa0",MAX=180;
+const KEY="f7acde3a3f6fada2ff75",HOST="paternal-unwomanly-other.ngrok-free.dev",MAX=180,SR=16000;
 const $=id=>document.getElementById(id);
 const sec=$("essayer"),btn=$("tryBtn"),st=$("tryStatus"),tm=$("tryTime"),log=$("tryLog"),err=$("tryErr"),orb=$("tryOrb");
-let vapi=null,state="idle",t0=0,tick=null,live={};
+let ws=null,state="idle",t0=0,tick=null,ctx=null,mic=null,proc=null,playAt=0,sources=[],live={},hint=null,guard=null;
 const label=t=>btn.querySelector("span").textContent=t;
 function set(s,txt){state=s;sec.dataset.state=s;st.textContent=txt;btn.disabled=s==="connecting";label(s==="idle"?"Parler à Vigie":s==="connecting"?"Connexion\u2026":"Raccrocher")}
 const fmt=n=>Math.floor(n/60)+":"+String(n%60).padStart(2,"0");
-function clock(on){clearInterval(tick);if(!on){tm.textContent="";return}t0=Date.now();tm.textContent="0:00 / 3:00";tick=setInterval(()=>{const n=Math.min(MAX,Math.round((Date.now()-t0)/1000));tm.textContent=fmt(n)+" / 3:00"},500)}
-function say(role,text,final){const k=role==="user"?"u":"a";let el=live[k];if(!el){el=document.createElement("div");el.className=k;log.appendChild(el);live[k]=el}el.textContent=text;el.classList.toggle("p",!final);if(final)live[k]=null;log.scrollTop=log.scrollHeight}
-function fail(e){const m=String((e&&(e.error&&e.error.message||e.errorMsg||e.message))||e||"");console.warn("Vigie demo",e);
- err.textContent=/permission|notallowed|denied|microphone|micro/i.test(m)?"Autorisez l\u2019accès au micro dans votre navigateur pour parler à Vigie.":"La démo vocale est momentanément indisponible. Écrivez-nous ou demandez votre appel de 15 minutes plus bas.";
- clock(false);orb.style.setProperty("--v",1);set("idle","Vigie est prêt à vous répondre.");try{vapi&&vapi.stop()}catch(_){}}
-let hint=null;
-async function start(){err.textContent="";log.textContent="";live={};set("connecting","Connexion à Vigie\u2026");clearTimeout(hint);hint=setTimeout(()=>{if(state==="connecting")st.textContent="Autorisez l\u2019accès au micro si votre navigateur vous le demande."},3500);setTimeout(()=>{if(state==="connecting")fail("timeout")},45000);
- try{if(!vapi){const mod=await import("https://cdn.jsdelivr.net/npm/@vapi-ai/web@3.1.1/+esm");const Vapi=(mod.default&&mod.default.default)||mod.default||mod.Vapi;vapi=new Vapi(PK);
-  vapi.on("call-start",()=>{set("listening","Vigie décroche\u2026");clock(true)});
-  vapi.on("speech-start",()=>set("speaking","Vigie parle"));
-  vapi.on("speech-end",()=>{orb.style.setProperty("--v",1);set("listening","À vous, Vigie vous écoute")});
-  vapi.on("volume-level",v=>{if(state==="speaking")orb.style.setProperty("--v",(1+Math.min(v,1)*.22).toFixed(3))});
-  vapi.on("message",m=>{if(m&&m.type==="transcript"&&m.transcript)say(m.role,m.transcript,m.transcriptType==="final")});
-  vapi.on("call-end",()=>{clock(false);orb.style.setProperty("--v",1);set("idle","Démo terminée. Vous pouvez recommencer.")});
-  vapi.on("error",e=>{if(state!=="idle")fail(e)});}
-  const c=await vapi.start(AID);if(!c&&state==="connecting")fail("start")}catch(e){fail(e)}}
-btn.addEventListener("click",()=>{if(state==="idle")start();else if(state!=="connecting"){set("idle","Démo terminée. Vous pouvez recommencer.");clock(false);try{vapi.stop()}catch(_){}}});
+function clock(on){clearInterval(tick);if(!on){tm.textContent="";return}t0=Date.now();tm.textContent="0:00 / 3:00";tick=setInterval(()=>{const n=Math.min(MAX,Math.round((Date.now()-t0)/1000));tm.textContent=fmt(n)+" / 3:00";if(n>=MAX)end()},500)}
+function say(role,text){const k=role==="user"?"u":"a";let el=live[k];if(!el){el=document.createElement("div");el.className=k;log.appendChild(el);live[k]=el}
+ if(k==="a"){el.textContent=(el.textContent+text).replace(/^\s+/,"")}else{el.textContent=text}
+ log.scrollTop=log.scrollHeight}
+function couper(){sources.forEach(s=>{try{s.stop()}catch(e){}});sources=[];playAt=0;orb.style.setProperty("--v",1)}
+function jouer(ab){if(!ctx)return;const i16=new Int16Array(ab);if(!i16.length)return;const buf=ctx.createBuffer(1,i16.length,SR),ch=buf.getChannelData(0);let e=0;
+ for(let i=0;i<i16.length;i++){ch[i]=i16[i]/32768;e+=Math.abs(ch[i])}
+ orb.style.setProperty("--v",(1+Math.min(1,e/i16.length*6)*.22).toFixed(3));
+ const src=ctx.createBufferSource();src.buffer=buf;src.connect(ctx.destination);playAt=Math.max(playAt,ctx.currentTime+0.04);src.start(playAt);playAt+=buf.duration;sources.push(src);
+ src.onended=()=>{sources=sources.filter(x=>x!==src);if(!sources.length){orb.style.setProperty("--v",1);if(state==="speaking")set("listening","À vous, Vigie vous écoute")}}}
+function startMic(){const ratio=ctx.sampleRate/SR;let reste=[],pos=0;
+ const envoyer=f=>{for(let i=0;i<f.length;i++)reste.push(f[i]);while(reste.length>=320){const fr=Int16Array.from(reste.splice(0,320));if(ws&&ws.readyState===1)ws.send(fr.buffer)}};
+ const src=ctx.createMediaStreamSource(mic);proc=ctx.createScriptProcessor(2048,1,1);
+ proc.onaudioprocess=e=>{const x=e.inputBuffer.getChannelData(0),out=[];
+  for(;pos<x.length;pos+=ratio){const a=Math.floor(pos),b=Math.min(x.length,Math.max(a+1,Math.floor(pos+ratio)));let s=0;for(let i=a;i<b;i++)s+=x[i];
+   out.push(Math.max(-32768,Math.min(32767,Math.round(s/(b-a)*32767))))}
+  pos-=x.length;envoyer(out)};
+ const muet=ctx.createGain();muet.gain.value=0;src.connect(proc);proc.connect(muet);muet.connect(ctx.destination);proc._src=src}
+function cleanup(){clearInterval(tick);clearTimeout(hint);clearTimeout(guard);couper();
+ if(proc){try{proc.disconnect();proc._src.disconnect()}catch(e){};proc=null}
+ if(mic){mic.getTracks().forEach(t=>t.stop());mic=null}
+ if(ws){const w=ws;ws=null;try{w.close()}catch(e){}}
+ if(ctx){try{ctx.close()}catch(e){};ctx=null}
+ live={}}
+function end(msg){set("idle",msg||"Vigie est prêt à vous répondre.");cleanup()}
+function fail(txt){err.textContent=txt||"La démo vocale est momentanément indisponible. Écrivez-nous ou demandez votre appel de 15 minutes plus bas.";end()}
+async function start(){err.textContent="";log.textContent="";live={};set("connecting","Connexion à Vigie\u2026");
+ clearTimeout(hint);hint=setTimeout(()=>{if(state==="connecting")st.textContent="Autorisez l\u2019accès au micro si votre navigateur vous le demande."},3500);
+ clearTimeout(guard);guard=setTimeout(()=>{if(state==="connecting")fail()},45000);
+ try{ctx=new (window.AudioContext||window.webkitAudioContext)();await ctx.resume();
+  try{mic=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true,channelCount:1}})}
+  catch(e){fail("Autorisez l\u2019accès au micro dans votre navigateur pour parler à Vigie.");return}
+  ws=new WebSocket("wss://"+HOST+"/demo-ws?k="+encodeURIComponent(KEY)+"&lang=fr");ws.binaryType="arraybuffer";
+  ws.onopen=()=>{clearTimeout(hint);clearTimeout(guard);set("listening","Vigie décroche\u2026");clock(true);startMic()};
+  ws.onmessage=ev=>{if(typeof ev.data!=="string"){jouer(ev.data);return}let d;try{d=JSON.parse(ev.data)}catch(e){return}
+   if(d.type==="UserStartedSpeaking"){couper();if(state!=="idle")set("listening","À vous, Vigie vous écoute")}
+   else if(d.type==="ConversationText"){if(d.role==="user")say("user",d.content||"");else{live.u=null;say("assistant",d.content||"");if(state==="listening")set("speaking","Vigie parle")}}
+   else if(d.type==="AgentStartedSpeaking"){if(state!=="idle")set("speaking","Vigie parle")}
+   else if(d.type==="AgentAudioDone"){live.a=null}
+   else if(d.type==="Error")console.warn("Vigie demo",d)};
+  ws.onclose=e=>{if(state!=="idle"){const c=e.code;end(c===4403?"La démo est très demandée en ce moment : réessayez dans quelques instants.":c===4429?"La démo a atteint sa limite du jour : revenez demain.":c===1000||c===1005?"Démo terminée. Vous pouvez recommencer.":"La démo vocale est momentanément indisponible. Écrivez-nous ou demandez votre appel de 15 minutes plus bas.")}};
+  ws.onerror=()=>{if(state!=="idle")fail()};
+ }catch(e){fail()}}
+btn.addEventListener("click",()=>{if(state==="idle")start();else if(state!=="connecting")end()});
 </script>
 <script>
 (function(){var $=function(i){return document.getElementById(i)};function n(i){var v=parseFloat($(i).value);return isFinite(v)&&v>0?v:0}
